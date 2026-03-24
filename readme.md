@@ -1,0 +1,1 @@
+Building the vulnerable application to understand how Burpsuit attack works. With full-stack technologies, seeing the exact code that causes the vulnerability bridges the gap between attacker and developer.
